@@ -1,0 +1,1 @@
+function p({T:r,box:t,mesh:f,color:x,light:h,ink:n,rail:i}){t(0,2.28,-2,2.64,2.65,1.1,i),t(0,2.56,-1.39,2.25,1.5,.2,n);for(let e=0;e<5;e++)t(0-.83+e*.4,2.37+.22*Math.sin(e*2),-1.24,.2,.22,.2,x);t(0,1.55,-1.15,2.74,.26,.86,n);for(let e=-1;e<=1;e++)f(new r.SphereGeometry(.14,10,8),e?x:h,0+.59*e,1.72,-1.07)}export{p as exhibit};

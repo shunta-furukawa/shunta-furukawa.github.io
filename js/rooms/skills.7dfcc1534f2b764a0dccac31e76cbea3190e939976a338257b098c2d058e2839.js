@@ -1,0 +1,1 @@
+function r({box:e,color:x,ink:f,rail:i}){for(let t=0;t<4;t++){e(0,1.35+t*.62,-2.21,2.9,.56,1.42,i);for(let n=0;n<8;n++)e(0-1.15+n*.23,1.35+t*.62,-1.48,.1,.26,.1,f);e(1,1.35+t*.62,-1.48,.4,.08,.1,x)}}export{r as exhibit};

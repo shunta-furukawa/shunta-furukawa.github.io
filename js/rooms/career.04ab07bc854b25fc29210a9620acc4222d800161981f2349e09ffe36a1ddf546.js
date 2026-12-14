@@ -1,0 +1,1 @@
+function i({T:e,box:n,mesh:a,i:s,color:x,light:o}){a(new e.TorusGeometry(1.02,.105,8,48),x,0,2.56,-2.18),n(0,2.85,-2,.08,.68,.1,o);let t=s*Math.PI/3;n(0+.3*Math.cos(t),2.56+.3*Math.sin(t),-2,.66,.08,.1,o).rotation.z=t}export{i as exhibit};
